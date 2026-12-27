@@ -1,0 +1,272 @@
+{
+  "users": 1000,
+  "insiders": 70,
+  "user_days": 330268,
+  "insiders_per_scenario": {
+    "1": 30,
+    "2": 30,
+    "3": 10
+  },
+  "users_who_left": 154,
+  "insiders_who_left": 70,
+  "full_history": {
+    "features": 44,
+    "roc_auc_fewest_active_days": 0.947,
+    "Logistic Regression": {
+      "precision": {
+        "mean": 0.91,
+        "sd": 0.007
+      },
+      "recall": {
+        "mean": 0.954,
+        "sd": 0.012
+      },
+      "f1": {
+        "mean": 0.932,
+        "sd": 0.006
+      },
+      "roc_auc": {
+        "mean": 0.996,
+        "sd": 0.001
+      },
+      "average_precision": {
+        "mean": 0.967,
+        "sd": 0.011
+      },
+      "insiders_in_top_70": {
+        "mean": 65.6,
+        "sd": 0.548
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.987,
+        "sd": 0.003
+      },
+      "recall_scenario_1": {
+        "mean": 0.967,
+        "sd": 0.0
+      },
+      "recall_scenario_2": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "recall_scenario_3": {
+        "mean": 0.78,
+        "sd": 0.084
+      }
+    },
+    "Random Forest": {
+      "precision": {
+        "mean": 0.963,
+        "sd": 0.007
+      },
+      "recall": {
+        "mean": 0.977,
+        "sd": 0.008
+      },
+      "f1": {
+        "mean": 0.97,
+        "sd": 0.003
+      },
+      "roc_auc": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "average_precision": {
+        "mean": 0.997,
+        "sd": 0.001
+      },
+      "insiders_in_top_70": {
+        "mean": 68.2,
+        "sd": 0.447
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.998,
+        "sd": 0.001
+      },
+      "recall_scenario_1": {
+        "mean": 0.967,
+        "sd": 0.0
+      },
+      "recall_scenario_2": {
+        "mean": 1.0,
+        "sd": 0.0
+      },
+      "recall_scenario_3": {
+        "mean": 0.94,
+        "sd": 0.055
+      }
+    },
+    "XGBoost": {
+      "precision": {
+        "mean": 0.936,
+        "sd": 0.012
+      },
+      "recall": {
+        "mean": 0.969,
+        "sd": 0.012
+      },
+      "f1": {
+        "mean": 0.952,
+        "sd": 0.011
+      },
+      "roc_auc": {
+        "mean": 0.998,
+        "sd": 0.0
+      },
+      "average_precision": {
+        "mean": 0.985,
+        "sd": 0.004
+      },
+      "insiders_in_top_70": {
+        "mean": 67.0,
+        "sd": 1.0
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.987,
+        "sd": 0.003
+      },
+      "recall_scenario_1": {
+        "mean": 0.967,
+        "sd": 0.0
+      },
+      "recall_scenario_2": {
+        "mean": 0.973,
+        "sd": 0.015
+      },
+      "recall_scenario_3": {
+        "mean": 0.96,
+        "sd": 0.055
+      }
+    }
+  },
+  "last_60_active_days": {
+    "features": 44,
+    "roc_auc_fewest_active_days": 0.492,
+    "Logistic Regression": {
+      "precision": {
+        "mean": 0.889,
+        "sd": 0.027
+      },
+      "recall": {
+        "mean": 0.917,
+        "sd": 0.021
+      },
+      "f1": {
+        "mean": 0.903,
+        "sd": 0.023
+      },
+      "roc_auc": {
+        "mean": 0.974,
+        "sd": 0.01
+      },
+      "average_precision": {
+        "mean": 0.947,
+        "sd": 0.005
+      },
+      "insiders_in_top_70": {
+        "mean": 64.0,
+        "sd": 1.581
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.977,
+        "sd": 0.009
+      },
+      "recall_scenario_1": {
+        "mean": 0.96,
+        "sd": 0.015
+      },
+      "recall_scenario_2": {
+        "mean": 0.933,
+        "sd": 0.033
+      },
+      "recall_scenario_3": {
+        "mean": 0.74,
+        "sd": 0.055
+      }
+    },
+    "Random Forest": {
+      "precision": {
+        "mean": 0.931,
+        "sd": 0.015
+      },
+      "recall": {
+        "mean": 0.917,
+        "sd": 0.012
+      },
+      "f1": {
+        "mean": 0.924,
+        "sd": 0.012
+      },
+      "roc_auc": {
+        "mean": 0.998,
+        "sd": 0.0
+      },
+      "average_precision": {
+        "mean": 0.98,
+        "sd": 0.002
+      },
+      "insiders_in_top_70": {
+        "mean": 64.6,
+        "sd": 0.548
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.999,
+        "sd": 0.001
+      },
+      "recall_scenario_1": {
+        "mean": 0.967,
+        "sd": 0.0
+      },
+      "recall_scenario_2": {
+        "mean": 0.913,
+        "sd": 0.038
+      },
+      "recall_scenario_3": {
+        "mean": 0.78,
+        "sd": 0.045
+      }
+    },
+    "XGBoost": {
+      "precision": {
+        "mean": 0.918,
+        "sd": 0.029
+      },
+      "recall": {
+        "mean": 0.951,
+        "sd": 0.008
+      },
+      "f1": {
+        "mean": 0.934,
+        "sd": 0.016
+      },
+      "roc_auc": {
+        "mean": 0.993,
+        "sd": 0.003
+      },
+      "average_precision": {
+        "mean": 0.978,
+        "sd": 0.003
+      },
+      "insiders_in_top_70": {
+        "mean": 65.4,
+        "sd": 0.894
+      },
+      "roc_auc_among_leavers": {
+        "mean": 0.992,
+        "sd": 0.002
+      },
+      "recall_scenario_1": {
+        "mean": 0.96,
+        "sd": 0.015
+      },
+      "recall_scenario_2": {
+        "mean": 0.993,
+        "sd": 0.015
+      },
+      "recall_scenario_3": {
+        "mean": 0.8,
+        "sd": 0.0
+      }
+    }
+  }
+}
